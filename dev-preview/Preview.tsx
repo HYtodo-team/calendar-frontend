@@ -26,10 +26,10 @@ export default function Preview() {
   const [result, setResult] = useState('');
   function start(kind: 'event'|'todo') { rejectNext = true; setResult(''); setOpen(kind); }
   function saved() { setOpen(null); setResult('다시 저장하기에 성공했어요. 예시 데이터는 보관하지 않아요.'); }
-  return <main className="preview"><p className="tag">Planary · 개발용 미리보기</p>
+  return <main className="preview"><p className="tag">HYtodo · 개발용 미리보기</p>
     <h1>일정과 투두 입력 확인</h1><p>폼을 열고 내용을 입력한 뒤 저장해 보세요. 첫 요청에는 예시 오류가 표시됩니다. 입력값과 커서 위치를 확인하고 다시 저장해 보세요.</p>
     <div className="buttons"><button onClick={() => start('event')}>일정 작성</button><button onClick={() => start('todo')}>투두 작성</button></div>
-    <p role="status">{result}</p><hr/><a href="/">Planary 사이트 열기 →</a><p className="note">이 페이지는 백엔드에 요청을 보내지 않습니다.</p>
+    <p role="status">{result}</p><hr/><a href="/">HYtodo 사이트 열기 →</a><p className="note">이 페이지는 백엔드에 요청을 보내지 않습니다.</p>
     {open === 'event' && <EventForm date={dateKey(new Date())} onClose={() => setOpen(null)} onSaved={saved}/>}
     {open === 'todo' && <TodoForm events={[]} onClose={() => setOpen(null)} onSaved={saved}/>}
   </main>;

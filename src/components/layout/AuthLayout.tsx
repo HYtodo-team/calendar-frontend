@@ -12,7 +12,7 @@ export default function AuthLayout({ title, description, children }: AuthLayoutP
     <main className="auth-layout">
       <section className="auth-card" aria-labelledby="auth-title">
         <header className="auth-header">
-          <div className="auth-logo" aria-label="Planary">P</div>
+          <div className="auth-logo" aria-label="HYtodo">H</div>
           <h1 id="auth-title">{title}</h1>
           <p>{description}</p>
         </header>

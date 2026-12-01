@@ -28,7 +28,7 @@ export default function SignupPage() {
   });
 
   return (
-    <AuthLayout title="Planary와 함께 시작해요" description="일정과 할 일을 한 곳에서 관리해 보세요">
+    <AuthLayout title="HYtodo와 함께 시작해요" description="일정과 할 일을 한 곳에서 관리해 보세요">
       <form className="auth-form" noValidate onSubmit={form.handleSubmit} aria-busy={form.isSubmitting}>
         <AuthField id="signup-email" name="email" label="이메일" type="email" autoComplete="email" required
           placeholder="you@example.com" value={form.values.email} error={form.errors.email} disabled={form.isSubmitting}
